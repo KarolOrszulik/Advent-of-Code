@@ -1,0 +1,8 @@
+0 = unordered, 1 = ordered
+
+| container     |  debug  | release |
++---------------+---------+---------|
+| set           | 11.931s |  1.243s |
+| unordered_set |  9.808s |  0.733s |
+
+ * "real" time measured by "time" utility
